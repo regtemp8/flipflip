@@ -1,8 +1,10 @@
 # Changelog
 
-#### v5.3.0 <small>(unreleased)</small>
+#### v5.3.0 <small>(11/28/2026)</small>
 - Add fade in/out start opacity and end opacity
 - Fix grid video controls
+- Upgrade Electron to 45.5.0
+- Upgrade 3rd party libraries
 
 #### v5.2.2 <small>(10/26/2026)</small>
 - Remove ImageFap
