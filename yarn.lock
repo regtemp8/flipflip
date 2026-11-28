@@ -1646,6 +1646,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@timfish/forge-externals-plugin@npm:0.2.1":
+  version: 0.2.1
+  resolution: "@timfish/forge-externals-plugin@npm:0.2.1"
+  dependencies:
+    flora-colossus: "npm:1.0.1"
+  checksum: 10c0/87d01efbb4f2a5edad591cdef8c3384adc0304d4d55485d671c67a3f43740fedd25ae383ace58ef23f43d4487c0f021aac540f1e18295f8b44fdba87530fc5b3
+  languageName: node
+  linkType: hard
+
 "@tokenizer/token@npm:^0.3.0":
   version: 0.3.0
   resolution: "@tokenizer/token@npm:0.3.0"
@@ -4532,6 +4541,7 @@ __metadata:
     "@mui/material": "npm:5.18.0"
     "@mui/styles": "npm:5.18.0"
     "@mui/system": "npm:5.18.0"
+    "@timfish/forge-externals-plugin": "npm:0.2.1"
     "@types/codemirror": "npm:^5.60.18"
     "@types/d3-ease": "npm:^3.0.2"
     "@types/jsdom": "npm:^30.0.0"
@@ -4599,6 +4609,16 @@ __metadata:
     wretch: "npm:^1.7.10"
   languageName: unknown
   linkType: soft
+
+"flora-colossus@npm:1.0.1":
+  version: 1.0.1
+  resolution: "flora-colossus@npm:1.0.1"
+  dependencies:
+    debug: "npm:^4.1.1"
+    fs-extra: "npm:^7.0.0"
+  checksum: 10c0/dac3683bcbec6fcb03e594af0b598927869dbb5babf5f413ff201abbd0bc3a286fddbbcc21917e2cb4baca7ef146022141c526b27a9790d4f677f0f30f4e049c
+  languageName: node
+  linkType: hard
 
 "flora-colossus@npm:^3.0.2":
   version: 3.0.2
@@ -4687,6 +4707,17 @@ __metadata:
     jsonfile: "npm:^6.0.1"
     universalify: "npm:^2.0.0"
   checksum: 10c0/5f579466e7109719d162a9249abbeffe7f426eb133ea486e020b89bc6d67a741134076bf439983f2eb79276ceaf6bd7b7c1e43c3fd67fe889863e69072fb0a5e
+  languageName: node
+  linkType: hard
+
+"fs-extra@npm:^7.0.0":
+  version: 7.0.1
+  resolution: "fs-extra@npm:7.0.1"
+  dependencies:
+    graceful-fs: "npm:^4.1.2"
+    jsonfile: "npm:^4.0.0"
+    universalify: "npm:^0.1.0"
+  checksum: 10c0/1943bb2150007e3739921b8d13d4109abdc3cc481e53b97b7ea7f77eda1c3c642e27ae49eac3af074e3496ea02fde30f411ef410c760c70a38b92e656e5da784
   languageName: node
   linkType: hard
 
@@ -8999,6 +9030,13 @@ __metadata:
   version: 8.12.3
   resolution: "undici@npm:8.12.3"
   checksum: 10c0/714919e62b4160eea195fb35c7f5c4907235741e47bfde8a014ac58f6d24df13434e23400d7f48e2c455fd2b259d27f07fce514f04a5b4e99936ba62cbc4bb71
+  languageName: node
+  linkType: hard
+
+"universalify@npm:^0.1.0":
+  version: 0.1.2
+  resolution: "universalify@npm:0.1.2"
+  checksum: 10c0/e70e0339f6b36f34c9816f6bf9662372bd241714dc77508d231d08386d94f2c4aa1ba1318614f92015f40d45aae1b9075cd30bd490efbe39387b60a76ca3f045
   languageName: node
   linkType: hard
 
