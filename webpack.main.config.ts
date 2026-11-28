@@ -38,6 +38,9 @@ export const mainConfig: Configuration = {
       __APP_VERSION__: JSON.stringify(require("./package.json").version),
     }),
   ],
+  externals: {
+    jsdom: "commonjs jsdom",
+  },
   resolve: {
     extensions: [".js", ".ts", ".json"],
   },
