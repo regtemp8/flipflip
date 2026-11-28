@@ -306,7 +306,10 @@ class GridPlayer extends React.Component<GridPlayerProps, GridPlayerState> {
                               setVideo={
                                 setVideo
                                   ? (video) =>
-                                      setVideo(rowIndex * row.length + colIndex, video)
+                                      setVideo(
+                                        rowIndex * row.length + colIndex,
+                                        video,
+                                      )
                                   : undefined
                               }
                               systemMessage={this.props.systemMessage}
